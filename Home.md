@@ -24,7 +24,10 @@ License: Copyright [2019] [Harry Mann]
 
 Import the widget using Extensions resource in QlikSense QMC.
 
+![Extension resource QMC](https://user-images.githubusercontent.com/53925424/69016466-aa2c7f80-09f2-11ea-80b5-aadf7d739b06.png)
+
 Once the widget is imported successfully, you can see the widget in the "Custom Objects" pane of QlikSense hub/app.
 
+![Widget Normal](https://user-images.githubusercontent.com/53925424/69016470-b9abc880-09f2-11ea-87b1-f74948ce001b.png)
 
 
